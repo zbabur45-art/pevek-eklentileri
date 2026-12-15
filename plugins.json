@@ -66,6 +66,30 @@
         "name": "KanalD"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
+        "fileHash": "sha256-17c3064ab0e9821f7be86fb579e78b3ddcc6958d5f2c1c01ab9782d70e2a4503",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/pevek-eklentileri",
+        "fileSize": 134360,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "zbabur45-art"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime",
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "Tr01Paket",
+        "description": "3 siteli paket: Kanal D, Hdfilmcehennemi, ATV",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/Tr01Paket.cs3",
+        "name": "Tr01Paket"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
         "fileHash": "sha256-df5ce4365a72d2b33c28128592a804bf731980d2af7e823e786c6f83815ff50d",
         "apiVersion": 1,
