@@ -21,6 +21,27 @@
         "name": "ATV"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-c1f84dbc5c14be98a18dd733da9860585bd8c1a03eb69d5b9b89ecfbca9bdcbc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/pevek-eklentileri",
+        "fileSize": 132731,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "zbabur45-art"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
         "fileHash": "sha256-a6114fe2275cf32bfd9f698fc774276b5be8ef55150084c726b0073d858e9efb",
         "apiVersion": 1,
