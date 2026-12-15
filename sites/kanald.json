@@ -4,9 +4,9 @@
   "name": "Kanal D",
   "mainUrl": "https://www.kanald.com.tr",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Documentary", "Anime", "Live", "Music"],
   "iconUrl": "",
-  "version": 2,
+  "version": 8,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama?q={query}",
