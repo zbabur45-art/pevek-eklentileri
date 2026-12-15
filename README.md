@@ -16,3 +16,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Paketler
 - tr: atv, kanald
+- tr01: kanald, hdfilmcehennemi, atv
