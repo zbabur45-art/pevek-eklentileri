@@ -19,5 +19,53 @@
         "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/ATV.cs3",
         "name": "ATV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
+        "fileHash": "sha256-a6114fe2275cf32bfd9f698fc774276b5be8ef55150084c726b0073d858e9efb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/pevek-eklentileri",
+        "fileSize": 132888,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "zbabur45-art"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime",
+            "Live"
+        ],
+        "version": 12010,
+        "internalName": "KanalD",
+        "description": "Kanal D (kanald.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/KanalD.cs3",
+        "name": "KanalD"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+        "fileHash": "sha256-df5ce4365a72d2b33c28128592a804bf731980d2af7e823e786c6f83815ff50d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/pevek-eklentileri",
+        "fileSize": 133551,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "zbabur45-art"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime",
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "TrPaket",
+        "description": "2 siteli paket: ATV, Kanal D",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/TrPaket.cs3",
+        "name": "TrPaket"
     }
 ]
