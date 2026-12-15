@@ -1,13 +1,14 @@
 {
-  "builtAt": "2026-12-15T22:03:53.829Z",
+  "builtAt": "2026-12-15T22:07:18.192Z",
   "repo": "zbabur45-art/pevek-eklentileri",
   "sites": 3,
-  "bundles": 1,
+  "bundles": 2,
   "cloudstreamModules": [
     "ATV",
     "Hdfilmcehennemi",
     "KanalD",
-    "TrPaket"
+    "TrPaket",
+    "Tr01Paket"
   ],
   "nuvioProviders": 3,
   "errors": []
