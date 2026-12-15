@@ -12,3 +12,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - ATV — https://www.atv.com.tr
 - Kanal D — https://www.kanald.com.tr
+
+## Paketler
+- tr: atv, kanald
