@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+        "fileHash": "sha256-0af18248b565629dc186055d1ab51fab93cd795d48bf06c98f0b727c27326a5e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zbabur45-art/pevek-eklentileri",
+        "fileSize": 132556,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "zbabur45-art"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "ATV",
+        "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/ATV.cs3",
+        "name": "ATV"
+    }
+]
