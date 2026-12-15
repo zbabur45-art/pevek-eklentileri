@@ -10,9 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/zbabur45-art/p
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **ATV** — https://www.atv.com.tr
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
-- **Kanal D** — https://www.kanald.com.tr
 
 ## Paketler
-- **tr01**: kanald, hdfilmcehennemi, atv
+- **tr01**: hdfilmcehennemi
