@@ -15,5 +15,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-a
 - **Kanal D** — https://www.kanald.com.tr
 
 ## Paketler
-- **tr**: atv, kanald
 - **tr01**: kanald, hdfilmcehennemi, atv
