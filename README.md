@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-a
 
 ## Siteler
 - **ATV** — https://www.atv.com.tr
+- **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 - **Kanal D** — https://www.kanald.com.tr
 
 ## Paketler
