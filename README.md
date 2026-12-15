@@ -9,5 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - ATV — https://www.atv.com.tr
+- Kanal D — https://www.kanald.com.tr

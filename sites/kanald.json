@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "kanald",
+  "name": "Kanal D",
+  "mainUrl": "https://www.kanald.com.tr",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/arama?q={query}",
+    "method": "GET",
+    "body": null,
+    "item": "div.item",
+    "title": "h3@text || .title@text || [class*=title]@text",
+    "href": "a@href",
+    "poster": "img@data-src || img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": "div.swiper-slide.visible"
+    },
+    {
+      "name": "Yepyeni Fragmanlar",
+      "url": "{mainUrl}/",
+      "item": "div.container-fluid.section-story-container div.swiper-slide.visible"
+    },
+    {
+      "name": "Taptaze Bölümler",
+      "url": "{mainUrl}/",
+      "item": "div.container-fluid.section-story div.swiper-slide.visible"
+    },
+    {
+      "name": "shorts",
+      "url": "{mainUrl}/",
+      "item": "div.d-shorts-container div.swiper-slide.visible"
+    },
+    {
+      "name": "Foto Galeri",
+      "url": "{mainUrl}/foto-galeri/?page={page}",
+      "item": "div.item"
+    },
+    {
+      "name": "Sinemalar",
+      "url": "{mainUrl}/sinemalar/?page={page}",
+      "item": "div.item"
+    },
+    {
+      "name": "Retro Diziler",
+      "url": "{mainUrl}/retro-d/",
+      "item": "div.swiper-slide"
+    },
+    {
+      "name": "CANLI",
+      "url": "{mainUrl}/canli-yayin",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": null
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": "{mainUrl}/canli-yayin"
+}
