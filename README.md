@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/zbabur45-a
 
 ## Siteler
 - **ATV** — https://www.atv.com.tr
+- **Kanal D** — https://www.kanald.com.tr
 
