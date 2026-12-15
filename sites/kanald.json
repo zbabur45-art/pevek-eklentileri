@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama?q={query}",
@@ -89,7 +89,17 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "kanaldvod.duhnet.tv",
+      "static.kanald.com.tr",
+      "dmxleo.dailymotion.com",
+      "cdndirector.dailymotion.com",
+      "vod3.cf.dmcdn.net",
+      "fonts.googleapis.com",
+      "geo.dailymotion.com",
+      "dailymotion.com",
+      "kanald-tr.2cnt.net"
+    ],
     "ajax": []
   },
   "nuvio": {
