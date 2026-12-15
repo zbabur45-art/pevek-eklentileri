@@ -1,0 +1,247 @@
+{
+  "search": {
+    "query": "örnek dizi",
+    "items": [
+      {
+        "title": "Örnek Dizi",
+        "url": "{BASE}/dizi/ornek-dizi/",
+        "poster": "https://cdn.test/img/dizi.jpg",
+        "year": 2019
+      },
+      {
+        "title": "Örnek Film",
+        "url": "{BASE}/film/ornek-film/",
+        "poster": "{BASE}/img/film.jpg",
+        "year": 2021
+      }
+    ]
+  },
+  "mainPage": [
+    {
+      "title": "Örnek Film",
+      "url": "{BASE}/film/ornek-film/"
+    },
+    {
+      "title": "Örnek Dizi",
+      "url": "{BASE}/dizi/ornek-dizi/"
+    }
+  ],
+  "film": {
+    "url": "{BASE}/film/ornek-film/",
+    "title": "Örnek Film",
+    "poster": "{BASE}/img/film-big.jpg",
+    "plot": "Bir örnek film.",
+    "year": 2021,
+    "tags": [
+      "Dram",
+      "Gerilim"
+    ],
+    "episodes": [],
+    "streams": [
+      "https://cdn.test/video/1080p/master.m3u8"
+    ],
+    "embeds": [
+      "{BASE}/embed/abc?x=1"
+    ]
+  },
+  "dizi": {
+    "url": "{BASE}/dizi/ornek-dizi/",
+    "title": "Örnek Dizi",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-1/bolum-1/"
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-1/bolum-2/"
+      },
+      {
+        "season": 2,
+        "episode": 1,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-2/bolum-1/"
+      }
+    ],
+    "episodeStreams": [
+      "{BASE}/media/s1e1-480p.mp4",
+      "https://cdn2.test/v/720p.mp4"
+    ],
+    "episodeEmbeds": [
+      "{BASE}/embed/xyz"
+    ]
+  },
+  "abs": [
+    [
+      "https://a.com",
+      "x/y",
+      "https://a.com/x/y"
+    ],
+    [
+      "https://a.com/d/e/f.html?q=1",
+      "../g",
+      "https://a.com/d/g"
+    ],
+    [
+      "https://a.com/d/e/",
+      "./h?z=2",
+      "https://a.com/d/e/h?z=2"
+    ],
+    [
+      "https://a.com/d/e/",
+      "?p=3",
+      "https://a.com/d/e/?p=3"
+    ],
+    [
+      "https://a.com/d/",
+      "//b.com/k",
+      "https://b.com/k"
+    ],
+    [
+      "https://a.com/d/",
+      "/root",
+      "https://a.com/root"
+    ]
+  ],
+  "ajaxFilm": {
+    "url": "{BASE}/film/ajax-film/",
+    "streams": [
+      "https://cdn3.test/hls/42/master.m3u8"
+    ],
+    "embeds": [
+      "https://player.test/e/42-1"
+    ]
+  },
+  "hiddenFilm": {
+    "url": "{BASE}/film/gizli-film/",
+    "streams": [
+      "https://cdn9.test/v.mp4",
+      "{BASE}/api/stream/?t=abc"
+    ],
+    "m3u8": [
+      false,
+      true
+    ],
+    "embeds": [
+      "https://www.youtube.com/watch?v=abcdefghijk",
+      "{BASE}/oynat/?t=x"
+    ]
+  },
+  "watchFilm": {
+    "url": "{BASE}/film/izleme-film/",
+    "embeds": [
+      "https://player.test/w/99"
+    ]
+  },
+  "labFilm": {
+    "url": "{BASE}/film/lab-film/",
+    "streams": [
+      "https://cdn.test/packed/master.m3u8",
+      "https://cdn.test/aes/index.m3u8",
+      "https://vd1.cdn.test/video.m3u8?cmd=x&expires=1",
+      "https://cdn.test/fire/master.m3u8?md5=x",
+      "https://cdn.test/api/77/master.m3u8?token=1"
+    ]
+  },
+  "labFilm2": {
+    "url": "{BASE}/film/lab2-film/",
+    "note": "Dood adresindeki 10 karakterlik rastgele ek testte RANDOM10 ile değiştirilir",
+    "streams": [
+      "https://cdn.test/dood/abc~RANDOM10?token=tok9abc",
+      "https://cdn.test/get_video?id=1&expires=2&token=t&stream=1",
+      "https://cdn.test/voe/master.m3u8?t=1",
+      "https://cdn.test/cx/77.m3u8",
+      "https://cdn.test/rv/m.m3u8",
+      "{BASE}/v/abc/123.mp4",
+      "https://cdn.test/mx/v.mp4?s=1"
+    ]
+  },
+  "richFilm": {
+    "url": "{BASE}/film/zengin-film/",
+    "title": "Zengin Film",
+    "year": 2019,
+    "tags": [
+      "Dram",
+      "Gerilim"
+    ],
+    "plot": "Uzun bir özet.",
+    "duration": 125,
+    "rating": 8.2,
+    "actors": [
+      "Ali Veli",
+      "Can Cem"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=zzzzzzzzzz2",
+    "recommendations": [
+      [
+        "Örnek Film",
+        "{BASE}/film/ornek-film/",
+        "https://img.test/ornek.jpg"
+      ],
+      [
+        "Gizli Film",
+        "{BASE}/film/gizli-film/",
+        "https://img.test/gizli.jpg"
+      ]
+    ]
+  },
+  "mirrorFilm": {
+    "url": "{BASE}/film/ayna-film/",
+    "embeds": [
+      "https://player.test/m/1",
+      "https://player.test/m/2"
+    ]
+  },
+  "fetchSearch": {
+    "rule": {
+      "url": "{BASE}/api/ara?q={query}",
+      "item": "a.search-result",
+      "title": "img@alt",
+      "href": "@href",
+      "poster": "img@src",
+      "year": ".year@text",
+      "headers": {
+        "X-Requested-With": "fetch"
+      }
+    },
+    "items": [
+      {
+        "title": "Ara Film",
+        "url": "{BASE}/film/ara-1/",
+        "poster": "https://img.test/a1.webp",
+        "year": 2020
+      },
+      {
+        "title": "Ara Dizi",
+        "url": "{BASE}/film/ara-2/",
+        "poster": "https://img.test/a2.webp",
+        "year": 2018
+      }
+    ]
+  },
+  "jsonSearch": {
+    "rule": {
+      "url": "{BASE}/api/liste?q={query}",
+      "item": ".pevek-item",
+      "title": "a@title",
+      "href": "a@href",
+      "poster": "img@src",
+      "year": ".year@text"
+    },
+    "items": [
+      {
+        "title": "Json Film",
+        "url": "{BASE}/film/json-1/",
+        "poster": "https://img.test/j1.jpg",
+        "year": 2021
+      },
+      {
+        "title": "Json Dizi & Ötesi",
+        "url": "https://site.test/dizi/json-2/",
+        "poster": "https://img.test/j2.jpg",
+        "year": 2019
+      }
+    ]
+  }
+}

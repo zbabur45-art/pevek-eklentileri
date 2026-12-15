@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "id": "atv",
+  "name": "ATV",
+  "mainUrl": "https://www.atv.com.tr",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 2,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/",
+    "method": "GET",
+    "body": null,
+    "item": "div.swiper-slide",
+    "title": "img@alt || a@text || @text",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "YENİ FRAGMANLAR TÜMÜ",
+      "url": "{mainUrl}/",
+      "item": "div.new-fragmans-content div.swiper-slide"
+    },
+    {
+      "name": "Hamal",
+      "url": "{mainUrl}/hamal",
+      "item": "div.row > div"
+    },
+    {
+      "name": "Müge Anlı ile Tatlı Sert",
+      "url": "{mainUrl}/muge-anli-ile-tatli-sert",
+      "item": "div.row > div"
+    },
+    {
+      "name": "Esra Erol'da",
+      "url": "{mainUrl}/esra-erolda",
+      "item": "div.row > div"
+    }
+  ],
+  "load": {
+    "title": "h1@text || title@text",
+    "poster": null,
+    "plot": "meta[name=description]@content",
+    "year": null,
+    "tags": "[class*=categor] a@text",
+    "episodes": {
+      "item": "div.slider-item a.blankpage.link",
+      "href": "@href",
+      "name": "@text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "div.swiper-slide",
+      "title": "img@alt || a@text || @text",
+      "href": "a@href",
+      "poster": "img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [
+      "securevideotoken.tmgrup.com.tr",
+      "httxxkbiqd.erbvr.com",
+      "videojs.tmgrup.com.tr"
+    ],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": "{mainUrl}/canli-yayin"
+}
