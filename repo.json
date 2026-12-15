@@ -1,0 +1,8 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/zbabur45-art/pevek-eklentileri/builds/plugins.json"
+  ]
+}
