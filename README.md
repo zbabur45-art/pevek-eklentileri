@@ -15,5 +15,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Kanal D — https://www.kanald.com.tr
 
 ## Paketler
-- tr: atv, kanald
 - tr01: kanald, hdfilmcehennemi, atv
